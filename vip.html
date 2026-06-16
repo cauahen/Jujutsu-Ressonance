@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Loja VIP - Jujutsu Ressonance</title>
+
+<style>
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #050505;
+    color: white;
+    text-align: center;
+}
+
+h1{
+    margin-top: 40px;
+    font-size: 55px;
+    color: #32cd32;
+    text-shadow: 0 0 25px #32cd32;
+}
+
+.subtitulo{
+    color: #aaa;
+    margin: 15px;
+    font-size: 18px;
+}
+
+/* Área dos VIPs */
+
+.container{
+    width: 90%;
+    margin: 50px auto;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Card */
+
+.vip{
+    width: 330px;
+    min-height: 800px;
+    background: #111;
+    border-radius: 15px;
+    padding: 25px;
+    transition: 0.4s;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.vip:hover{
+    transform: translateY(-10px);
+}
+
+/* Títulos */
+
+.kamo h2{
+    color: #ff4d4d;
+}
+
+.jackpot h2{
+    color: #32cd32;
+}
+
+.copy h2{
+    color: #9b59b6;
+}
+
+.king h2{
+    color: #8b0000;
+}
+
+/* Bordas */
+
+.kamo{
+    border: 2px solid #ff4d4d;
+    box-shadow: 0 0 20px #ff4d4d;
+}
+
+.jackpot{
+    border: 2px solid #32cd32;
+    box-shadow: 0 0 20px #32cd32;
+}
+
+.copy{
+    border: 2px solid #9b59b6;
+    box-shadow: 0 0 20px #9b59b6;
+}
+
+.king{
+    border: 2px solid #8b0000;
+    box-shadow: 0 0 25px #8b0000;
+}
+
+.preco{
+    font-size: 35px;
+    margin: 15px;
+    font-weight: bold;
+}
+
+ul{
+    text-align: left;
+    margin-top: 15px;
+    flex-grow: 1;
+}
+
+li{
+    margin: 8px;
+}
+
+/* Botão */
+
+.botao{
+    display: inline-block;
+    margin-top: auto;
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    border: 2px solid white;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.botao:hover{
+    background: white;
+    color: black;
+}
+
+/* Voltar */
+
+.voltar{
+    margin: 40px;
+}
+
+.voltar a{
+    color: #32cd32;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>💎 DESPERTE SEU PODER</h1>
+
+<p class="subtitulo">
+Escolha o VIP que irá definir seu caminho no mundo Jujutsu.
+</p>
+
+
+<div class="container">
+
+
+<!-- KAMO -->
+
+<div class="vip kamo">
+
+<h2>VIP KAMO</h2>
+
+<p class="preco">
+R$19,99
+</p>
+
+<ul>
+<li>🎲 12 Spins Universais</li>
+
+<li>🎒 Kit Médio:
+<br>• Backpack Nível Ouro
+<br>• 5 Moedas de Esmeralda
+<br>• 4 Packs de Comida
+<br>• 2 Armas Amaldiçoadas
+<br>• 1 Motoca
+<br>• 1 Barril de Combustível
+</li>
+
+<li>💸 Cargo de desconto com 5% OFF em futuros VIPs</li>
+
+<li>⚡ Prioridade no suporte, pulando a fila de atendimento</li>
+
+<li>💬 Chat exclusivo para membros VIP</li>
+
+<li>👀 Acesso a spoilers e novidades antecipadas</li>
+
+<li>📝 Vaga garantida na Whitelist, sem necessidade de formulário</li>
+</ul>
+
+<a href="kamo.html" class="botao">
+ADQUIRIR PODER
+</a>
+
+</div>
+
+
+<!-- JACKPOT -->
+
+<div class="vip jackpot">
+
+<h2>VIP JACKPOT</h2>
+
+<p class="preco">
+R$29,99
+</p>
+
+<ul>
+<li>🎲 24 Spins Universais</li>
+
+<li>🎒 Kit Médio:
+<br>• Backpack Nível Ouro
+<br>• 1 Moeda de Diamante
+<br>• 4 Packs de Comida
+<br>• 2 Armas Amaldiçoadas
+<br>• 1 Motoca
+<br>• 1 Barril de Combustível
+</li>
+
+<li>📖 Livro de Domínio Simples</li>
+
+<li>💸 Cargo de desconto com 10% OFF em futuros VIPs</li>
+
+<li>⚡ Prioridade no suporte, pulando a fila de atendimento</li>
+
+<li>💬 Chat exclusivo para membros VIP</li>
+
+<li>👀 Acesso a spoilers e novidades antecipadas</li>
+
+<li>📝 Vaga garantida na Whitelist, sem necessidade de formulário</li>
+</ul>
+
+<a href="jackpot.html" class="botao">
+ADQUIRIR PODER
+</a>
+
+</div>
+
+
+<!-- COPY -->
+
+<div class="vip copy">
+
+<h2>VIP COPY</h2>
+
+<p class="preco">
+R$49,99
+</p>
+
+<ul>
+<li>🎲 60 Spins Universais</li>
+
+<li>🎒 Kit Completo:
+<br>• Backpack Nível Netherita
+<br>• 2 Moedas de Diamante
+<br>• 6 Packs de Carne
+<br>• Picareta de Netherita
+<br>• Espada VIP Exclusiva
+<br>• 1 Carro
+<br>• 3 Barris de Combustível
+</li>
+
+<li>💸 Cargo de desconto com 30% OFF em futuros VIPs</li>
+
+<li>⚡ Prioridade no suporte, pulando a fila de atendimento</li>
+
+<li>💬 Chat exclusivo para membros VIP</li>
+
+<li>👀 Acesso a spoilers e novidades antecipadas</li>
+
+<li>📝 Vaga garantida na Whitelist, sem necessidade de formulário</li>
+
+<li>🎁 Permissão para presentear um amigo com o VIP Kamo</li>
+</ul>
+
+<a href="copy.html" class="botao">
+ADQUIRIR PODER
+</a>
+
+</div>
+
+
+<!-- KING -->
+
+<div class="vip king">
+
+<h2>VIP KING OF CURSES</h2>
+
+<p class="preco">
+R$79,99
+</p>
+
+<ul>
+<li>👑 Escolha livre de técnica e raça, mesmo que estejam lotadas</li>
+
+<li>🎒 Kit Supremo:
+<br>• Backpack Nível Netherita
+<br>• 2 Moedas de Diamante
+<br>• 6 Packs de Carne
+<br>• Picareta de Netherita
+<br>• Espada VIP Exclusiva
+<br>• 1 Carro
+<br>• 3 Barris de Combustível
+</li>
+
+<li>💸 Cargo de desconto com 45% OFF em futuros VIPs</li>
+
+<li>⚡ Prioridade máxima no suporte, sempre ficando na frente da fila</li>
+
+<li>💬 Chat exclusivo para membros VIP</li>
+
+<li>👀 Acesso a spoilers e conteúdos antecipados</li>
+
+<li>📝 Sua vaga e a vaga de um amigo garantidas na Whitelist</li>
+
+<li>🎁 Permissão para presentear um amigo com o VIP Jackpot</li>
+</ul>
+
+<a href="king.html" class="botao">
+ADQUIRIR PODER
+</a>
+
+</div>
+
+
+</div>
+
+
+<div class="voltar">
+
+<a href="index.html">
+⬅ Voltar ao Início
+</a>
+
+</div>
+
+
+</body>
+
+</html>
