@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,22 +14,64 @@
     padding: 0;
     box-sizing: border-box;
     font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
 }
 
 body{
-    background-color: #050505;
+    background: #050505;
     color: white;
+    overflow-x: hidden;
 }
+
+/* Barra de navegação */
+
+nav{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 8%;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    border-bottom: 1px solid #32cd32;
+}
+
+.logo{
+    color: #32cd32;
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: 0 0 15px #32cd32;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.menu a:hover{
+    color: #32cd32;
+    text-shadow: 0 0 15px #32cd32;
+}
+
 
 /* Tela inicial */
 
 .hero{
     height: 100vh;
-    background: 
-    linear-gradient(rgba(0,0,0,0.7),
-    rgba(0,0,0,0.9)),
-    url("https://i.postimg.cc/fyc70QsR/sukuna.webp");
-    
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,0.95)
+    ),
+    url("https://i.postimg.cc/XYW43h4s/jujut.jpg");
+
     background-size: cover;
     background-position: center;
 
@@ -36,87 +79,233 @@ body{
     justify-content: center;
     align-items: center;
     text-align: center;
+
+    animation: zoom 15s infinite alternate;
 }
 
-.conteudo h1{
-    font-size: 65px;
-    color: #32cd32;
-    text-shadow: 0 0 25px #32cd32;
-    animation: brilho 2s infinite;
-}
+@keyframes zoom{
+    from{
+        background-size: 100%;
+    }
 
-@keyframes brilho{
-    50%{
-        text-shadow: 0 0 45px #32cd32;
+    to{
+        background-size: 115%;
     }
 }
 
-.conteudo p{
-    margin: 20px;
-    font-size: 22px;
+.conteudo h1{
+    font-size: 75px;
+    color: #32cd32;
+
+    text-shadow:
+    0 0 20px #32cd32,
+    0 0 50px #32cd32;
+
+    animation: brilho 2s infinite;
 }
 
-/* Botões */
+
+@keyframes brilho{
+    50%{
+        text-shadow:
+        0 0 30px #32cd32,
+        0 0 70px #32cd32;
+    }
+}
+
+
+.conteudo p{
+    margin-top: 20px;
+    font-size: 22px;
+    color: #ddd;
+}
+
+
+/* Botões principais */
+
+.botoes{
+    margin-top: 35px;
+}
 
 .botoes a{
     display: inline-block;
-    margin: 10px;
     padding: 15px 35px;
+    margin: 10px;
+    border: 2px solid #32cd32;
+    border-radius: 10px;
+
     color: white;
     text-decoration: none;
-    border: 2px solid #32cd32;
-    border-radius: 8px;
     transition: 0.4s;
 }
 
 .botoes a:hover{
     background: #32cd32;
     color: black;
+    box-shadow: 0 0 30px #32cd32;
+}
+
+
+/* Botão especial Tengen */
+
+.tengen{
+    border-color: #00bfff !important;
+}
+
+.tengen:hover{
+    background: #00bfff !important;
+    box-shadow: 0 0 30px #00bfff !important;
+}
+
+
+/* Configuração das seções */
+
+section{
+    padding: 100px 10%;
+}
+
+.titulo{
+    text-align: center;
+    font-size: 45px;
+    color: #32cd32;
+    margin-bottom: 50px;
+    text-shadow: 0 0 20px #32cd32;
+}
+
+
+/* Cards */
+
+.cards{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+
+.card{
+    width: 300px;
+    background: #111;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #32cd32;
+    transition: 0.4s;
+}
+
+
+.card:hover{
+    transform: translateY(-10px);
     box-shadow: 0 0 25px #32cd32;
 }
 
-/* Seções */
 
-section{
-    padding: 35px 10%;
-    text-align: center;
-}
-
-section h2{
+.card h3{
     color: #32cd32;
-    font-size: 40px;
     margin-bottom: 15px;
-    text-shadow: 0 0 15px #32cd32;
 }
 
-.caixa{
-    background: #111;
-    padding: 25px;
-    border-radius: 12px;
-    border: 1px solid #32cd32;
-    box-shadow: 0 0 25px rgba(50,205,50,0.6);
-    transition: 0.3s;
+.card p{
+    color: #ccc;
+    line-height: 25px;
 }
 
-.caixa:hover{
-    transform: scale(1.01);
-    box-shadow: 0 0 35px rgba(50,205,50,0.9);
+/* Barra de rolagem */
+
+::-webkit-scrollbar{
+    width: 10px;
 }
+
+::-webkit-scrollbar-track{
+    background: #050505;
+}
+
+::-webkit-scrollbar-thumb{
+    background: #32cd32;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background: #00ff00;
+}
+
 
 /* Rodapé */
 
 footer{
     background: #000;
-    padding: 20px;
+    padding: 30px;
     text-align: center;
     color: #888;
+    border-top: 1px solid #32cd32;
+}
+
+
+/* Responsivo para celular */
+
+@media(max-width: 800px){
+
+    .conteudo h1{
+        font-size: 45px;
+    }
+
+    .conteudo p{
+        font-size: 18px;
+    }
+
+    .menu{
+        display: none;
+    }
+
+    .titulo{
+        font-size: 35px;
+    }
+
+    .card{
+        width: 100%;
+    }
 }
 
 </style>
 
 </head>
 
+
 <body>
+
+
+<!-- MENU -->
+
+<nav>
+
+<div class="logo">
+JUJUTSU RESSONANCE
+</div>
+
+
+<div class="menu">
+
+<a href="#sobre">
+Sobre</a>
+
+<a href="vip.html">
+VIP</a>
+
+<a href="regras.html">
+Regras</a>
+
+<a href="tengen.html">
+Tengen
+</a>
+
+<a href="https://discord.gg/7vxbFaAfYM" target="_blank">
+Discord
+</a>
+
+</div>
+
+</nav>
+
+
 
 <!-- TELA INICIAL -->
 
@@ -124,25 +313,39 @@ footer{
 
 <div class="conteudo">
 
-<h1>JUJUTSU RESSONANCE</h1>
+<h1>
+JUJUTSU RESSONANCE
+</h1>
 
 <p>
 O destino dos feiticeiros está em suas mãos.
 </p>
 
+<p>
+A barreira entre humanos e maldições está se enfraquecendo.
+Escolha seu caminho e escreva sua própria lenda no mundo Jujutsu.
+</p>
+
 
 <div class="botoes">
 
-<a href="https://discord.gg/7vxbFaAfYM" target="_blank">
-Discord
+<a href="https://discord.gg/GQZKV7My3t" target="_blank">
+👥 Discord
 </a>
+
 
 <a href="vip.html">
-Loja Vip
+💎 Loja VIP
 </a>
+
 
 <a href="regras.html">
-Regras
+📜 Regras
+</a>
+
+
+<a href="tengen.html" class="tengen">
+📚 Crônicas de Tengen
 </a>
 
 </div>
@@ -150,47 +353,192 @@ Regras
 </div>
 
 </div>
+
 
 
 <!-- SOBRE -->
 
+<section id="sobre">
+
+<h2 class="titulo">
+🏯 SOBRE O SERVIDOR
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>
+🌀 Um novo mundo
+</h3>
+
+<p>
+Viva uma experiência de RP inspirada em Jujutsu Kaisen.
+Crie sua própria história, enfrente maldições, faça alianças
+e decida o futuro do mundo Jujutsu.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+⚔️ Evolução
+</h3>
+
+<p>
+Participe de missões, descubra novas técnicas amaldiçoadas,
+evolua seu personagem e alcance o nível de um verdadeiro
+feiticeiro especial.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+🌎 Informações
+</h3>
+
+<p>
+Versão: 1.20.1<br><br>
+
+IP:<br>
+jujutsuressonance.magnohost.com.br
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+<!-- MUNDO JUJUTSU -->
+
 <section>
 
-<h2>Sobre o Servidor</h2>
+<h2 class="titulo">
+⚔️ O MUNDO JUJUTSU
+</h2>
 
-<div class="caixa">
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>
+🏫 Feiticeiros
+</h3>
 
 <p>
-Jujutsu Ressonance é um servidor de RP inspirado no universo de Jujutsu Kaisen.
-Crie seu próprio personagem, evolua suas habilidades, participe de missões,
-descubra técnicas amaldiçoadas e escreva sua própria história.
+Proteja a humanidade das maldições. Entre na Escola Jujutsu,
+treine suas habilidades, complete missões e alcance o título
+de um poderoso feiticeiro de grau especial.
 </p>
 
-<br>
+</div>
+
+
+<div class="card">
+
+<h3>
+👹 Maldições
+</h3>
 
 <p>
-
-Versão: 1.20.1<br>
-IP: jujutsuressonance.magnohost.com.br
+Nasça do medo humano e trilhe seu caminho como uma maldição.
+Evolua, conquiste territórios, realize rituais e desafie os
+feiticeiros pelo domínio do mundo.
 </p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+👑 Clãs
+</h3>
+
+<p>
+Carregue o legado dos grandes clãs Jujutsu. Descubra técnicas
+herdadas e construa sua própria história dentro do seu sangue.
+</p>
+
+</div>
+
 
 </div>
 
 </section>
 
 
+
 <!-- VIP -->
 
 <section>
 
-<h2>VIP</h2>
+<h2 class="titulo">
+💎 LOJA VIP
+</h2>
 
-<div class="caixa">
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>
+🔥 Vantagens Exclusivas
+</h3>
 
 <p>
-Apoie o servidor e receba vantagens exclusivas como cargos especiais,
-recompensas únicas e mais benefícios dentro do mundo Jujutsu.
+Adquira VIPs especiais com spins, kits, descontos em futuras
+temporadas, acesso a conteúdos exclusivos e muito mais.
 </p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+💰 Apoie o Servidor
+</h3>
+
+<p>
+Sua contribuição ajuda a manter o Jujutsu Ressonance ativo,
+melhorando o RP, os eventos e trazendo novas atualizações.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+💎 Acesse a Loja
+</h3>
+
+<p>
+Conheça todos os pacotes disponíveis e escolha o caminho que
+levará seu personagem a um novo nível.
+</p>
+
+<br>
+
+<a href="vip.html">
+Ver VIPs
+</a>
+
+</div>
+
 
 </div>
 
@@ -201,27 +549,69 @@ recompensas únicas e mais benefícios dentro do mundo Jujutsu.
 
 <section>
 
-<h2>STAFF</h2>
+<h2 class="titulo">
+👑 EQUIPE STAFF
+</h2>
 
-<div class="caixa">
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>
+👑 Remyson
+</h3>
 
 <p>
-Dono: 𝑹𝒆𝒎𝒚𝒔𝒐𝒏<br>
-Sub Dono: Caheng<br>
-Developer: 𝙉𝙞𝙜𝙝𝙩<br>
-Administradores: Leo, Drako, Renji, Pingo
+Fundador do Jujutsu Ressonance. Responsável pela criação do
+mundo, história e administração geral do servidor.
 </p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+⚔️ Caheng
+</h3>
+
+<p>
+Sub Dono responsável pelo gerenciamento da comunidade e pelo
+auxílio no desenvolvimento do servidor.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+🧪 Night
+</h3>
+
+<p>
+Developer responsável por sistemas, configurações e melhorias
+técnicas do servidor.
+</p>
+
+</div>
+
 
 </div>
 
 </section>
 
 
+<!-- RODAPÉ -->
+
 <footer>
 
-Jujutsu Ressonance © 2026 - Todos os direitos reservados.
+⚡ Jujutsu Ressonance © 2026 — O destino dos feiticeiros está em suas mãos.
 
 </footer>
+
 
 </body>
 
